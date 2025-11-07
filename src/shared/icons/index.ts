@@ -13,3 +13,5 @@ export * from './Visa';
 export * from './Plus';
 export * from './ChevronLeft';
 export * from './Readed';
+export * from './Layers';
+export * from './DeliveryIcon';

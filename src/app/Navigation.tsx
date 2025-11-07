@@ -44,6 +44,15 @@ const BottomNavigator = () => {
           fontSize: 12,
           fontFamily: 'Inter_18pt-Regular',
         },
+        headerStyle: {
+          backgroundColor: colors[theme_value].background,
+        },
+        headerTitleStyle: {
+          color: colors[theme_value].textSolid,
+        },
+        sceneStyle: {
+          backgroundColor: colors[theme_value].background,
+        },
       }}
     >
       <BottomTab.Screen
